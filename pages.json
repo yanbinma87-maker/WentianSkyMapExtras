@@ -1,0 +1,39 @@
+{
+  "_comment": "Text of the web pages. Edit, then: python make_pages.py. The first language gets privacy.html / support.html; others privacy-<lang>.html. Put the app icon here as logo.png (180x180, rounded or not).",
+  "site": "Wentian Sky Map",
+  "contact": "support@dailynumbergames.com",
+  "updated": "2026-12-23",
+  "languages": {
+    "en": {
+      "lang_name": "English",
+      "tagline": "An app for iPhone.",
+      "privacy_title": "Privacy Policy",
+      "support_title": "Support",
+      "updated_label": "Last updated",
+      "contact_heading": "Contact",
+      "contact_text": "Questions or problems? Write to {email}.",
+      "privacy": [
+        ["Wentian Sky Map collects no data", [
+          "Wentian Sky Map does not collect, store or share any personal information. There are no accounts, no ads, no analytics and no tracking, and the app contains no third-party code that collects data."
+        ]],
+        ["What stays on your device", [
+          "Your progress and settings are saved only on your device. They are never sent to us or to anyone else. Deleting the app deletes them."
+        ]],
+        ["Purchases", [
+          "Any payment is handled by Apple's App Store; we never see your payment details or your Apple Account. Apple's privacy policy applies: <a href=\"https://www.apple.com/legal/privacy/\">apple.com/legal/privacy</a>."
+        ]],
+        ["Children", [
+          "The app is suitable for all ages. Because it collects no data at all, it collects none from children either."
+        ]],
+        ["Changes", [
+          "If this policy changes, the new version will be posted on this page with a new date."
+        ]]
+      ],
+      "faq_intro": "Answers to common questions about Wentian Sky Map.",
+      "faq": [
+        ["I deleted the app and my progress is gone.", "Progress is kept only on your device and is not copied anywhere, so deleting the app removes it."],
+        ["How do I ask for a refund?", "Refunds are handled by Apple: visit <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>."]
+      ]
+    }
+  }
+}
