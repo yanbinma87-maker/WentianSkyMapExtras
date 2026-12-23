@@ -1,38 +1,247 @@
 {
-  "_comment": "Text of the web pages. Edit, then: python make_pages.py. The first language gets privacy.html / support.html; others privacy-<lang>.html. Put the app icon here as logo.png (180x180, rounded or not).",
-  "site": "Wentian Sky Map",
+  "_comment": "Text of the web pages. Edit, then: python make_pages.py. The first language gets privacy.html / support.html; others privacy-<lang>.html. Put the app icon here as logo.png (180x180, rounded or not). zh-Hant is converted from zh-Hans (OpenCC s2twp) and then checked by eye.",
+  "site": "问天 Wentian",
   "contact": "support@dailynumbergames.com",
   "updated": "2026-12-23",
   "languages": {
     "en": {
       "lang_name": "English",
-      "tagline": "An app for iPhone.",
+      "tagline": "问天 Wentian: hold up your iPhone and see the stars, planets, constellations, Chinese star lore and zodiac signs in that direction, with the Chinese almanac (黄历).",
       "privacy_title": "Privacy Policy",
       "support_title": "Support",
       "updated_label": "Last updated",
       "contact_heading": "Contact",
       "contact_text": "Questions or problems? Write to {email}.",
       "privacy": [
-        ["Wentian Sky Map collects no data", [
-          "Wentian Sky Map does not collect, store or share any personal information. There are no accounts, no ads, no analytics and no tracking, and the app contains no third-party code that collects data."
-        ]],
-        ["What stays on your device", [
-          "Your progress and settings are saved only on your device. They are never sent to us or to anyone else. Deleting the app deletes them."
-        ]],
-        ["Purchases", [
-          "Any payment is handled by Apple's App Store; we never see your payment details or your Apple Account. Apple's privacy policy applies: <a href=\"https://www.apple.com/legal/privacy/\">apple.com/legal/privacy</a>."
-        ]],
-        ["Children", [
-          "The app is suitable for all ages. Because it collects no data at all, it collects none from children either."
-        ]],
-        ["Changes", [
-          "If this policy changes, the new version will be posted on this page with a new date."
-        ]]
+        [
+          "In short",
+          [
+            "Wentian has no accounts and keeps your settings on your iPhone. We, the developer, receive no personal information from the app. The app shows ads from Google AdMob. The ads are not personalised: the app does not ask to track you and does not use your device's advertising identifier."
+          ]
+        ],
+        [
+          "Your location",
+          [
+            "To show the sky above you, the app asks for your location while you are using it. Your location is used only on your iPhone to calculate the positions of the stars and planets, and is never sent to us or to anyone else. You can choose a city from a list instead."
+          ]
+        ],
+        [
+          "Motion sensors",
+          [
+            "The app reads the iPhone's compass and motion sensors to follow where you point it. This happens only on your iPhone and nothing is stored or sent."
+          ]
+        ],
+        [
+          "Advertising",
+          [
+            "Google AdMob shows a banner at the bottom of the sky view. To deliver ads, count them and prevent fraud, Google's software receives information such as your IP address (which can suggest an approximate location), your device model and iOS version, and how you interact with the ads. The ads are not personalised and the information is not used to track you across other companies' apps and websites. Google's privacy policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>; how Google uses information from apps that use its services: <a href=\"https://policies.google.com/technologies/partner-sites\">policies.google.com/technologies/partner-sites</a>."
+          ]
+        ],
+        [
+          "What we keep",
+          [
+            "Nothing. There are no accounts, no analytics and no crash reporting in the app. If you have agreed in iOS Settings to share analytics with app developers, Apple may send us anonymous crash reports."
+          ]
+        ],
+        [
+          "Children",
+          [
+            "Wentian is a general-audience app. We do not knowingly collect personal information from children, and the ads are not personalised."
+          ]
+        ],
+        [
+          "Changes",
+          [
+            "If this policy changes, the new version will be posted on this page with a new date."
+          ]
+        ]
       ],
-      "faq_intro": "Answers to common questions about Wentian Sky Map.",
+      "faq_intro": "Answers to common questions about Wentian.",
       "faq": [
-        ["I deleted the app and my progress is gone.", "Progress is kept only on your device and is not copied anywhere, so deleting the app removes it."],
-        ["How do I ask for a refund?", "Refunds are handled by Apple: visit <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>."]
+        [
+          "The map doesn't line up with the sky.",
+          "The compass in an iPhone can be thrown off by metal, magnets and cases. Move away from them and wave the phone in a figure eight a few times. Also check that location (or the chosen city) and the time are right in Settings."
+        ],
+        [
+          "Does it work without an internet connection?",
+          "Yes. The stars, constellations, planets and the almanac are all built into the app. Only the ad banner needs a connection."
+        ],
+        [
+          "Why isn't a zodiac sign in the constellation of the same name?",
+          "A zodiac sign is a fixed 30° step along the Sun's yearly path, counted from the spring equinox. The equinox drifts slowly against the stars (by about one constellation in 2,000 years), so today each sign lies mostly in the constellation to the west of the one it is named after. The app shows both: signs in purple along the ecliptic, constellations with their lines."
+        ],
+        [
+          "What is the almanac (黄历)?",
+          "The traditional Chinese calendar for each day: the lunar date, the 干支 (stems and branches), the 24 solar terms, the mansion and officer of the day, and the activities the tradition calls good (宜) or best avoided (忌). It is shown as cultural information, not as advice."
+        ],
+        [
+          "Where does the data come from?",
+          "Stars: XHIP (Anderson & Francis 2012) via d3-celestial by Olaf Frohn (BSD licence). Chinese asterisms: Stellarium's Chinese sky culture, via d3-celestial. Planets: JPL. Exoplanets: NASA Exoplanet Archive. Chinese calendar: lunar-javascript by 6tail (MIT licence). The Chinese asterism data as used in the app is available here under <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>, like its source: <a href=\"data/chinese-asterisms.json\">chinese-asterisms.json</a>."
+        ],
+        [
+          "Why are there ads?",
+          "They keep Wentian free. There is one small banner at the bottom of the sky view, and it is not personalised."
+        ]
+      ]
+    },
+    "zh-Hans": {
+      "lang_name": "简体中文",
+      "tagline": "问天：举起 iPhone，即可看到那个方向的恒星、行星、星座、中国星官与黄道十二星座，并附黄历。",
+      "privacy_title": "隐私政策",
+      "support_title": "支持",
+      "updated_label": "最后更新",
+      "contact_heading": "联系我们",
+      "contact_text": "有问题或建议？请发邮件至 {email}。",
+      "privacy": [
+        [
+          "概要",
+          [
+            "问天没有账户，您的设置只保存在您的 iPhone 上。我们（开发者）不会从应用获得任何个人信息。应用会显示 Google AdMob 提供的广告。这些广告不是个性化广告：应用不会请求跟踪您，也不会使用设备的广告标识符。"
+          ]
+        ],
+        [
+          "您的位置",
+          [
+            "为了显示您头顶的星空，应用会在您使用期间请求位置权限。位置只在您的 iPhone 上用于计算星星和行星的位置，绝不会发送给我们或任何人。您也可以改为从列表中选择城市。"
+          ]
+        ],
+        [
+          "运动传感器",
+          [
+            "应用读取 iPhone 的指南针和运动传感器，以跟随您手机指向的方向。这些数据只在您的 iPhone 上使用，不会被保存或发送。"
+          ]
+        ],
+        [
+          "广告",
+          [
+            "Google AdMob 在星空画面底部显示一条横幅广告。为了投放和统计广告并防止欺诈，Google 的软件会收到一些信息，例如您的 IP 地址（可能反映大致位置）、设备型号和 iOS 版本，以及您与广告的互动。这些广告不是个性化广告，相关信息不会用于跨其他公司的应用和网站跟踪您。Google 隐私政策：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>；Google 如何使用来自应用的信息：<a href=\"https://policies.google.com/technologies/partner-sites\">policies.google.com/technologies/partner-sites</a>。"
+          ]
+        ],
+        [
+          "我们保存什么",
+          [
+            "什么也不保存。应用中没有账户、没有分析工具，也没有崩溃报告。如果您在 iOS 设置中同意与应用开发者共享分析数据，Apple 可能会向我们发送匿名的崩溃报告。"
+          ]
+        ],
+        [
+          "儿童",
+          [
+            "问天是面向所有人的应用。我们不会有意收集儿童的个人信息，广告也不是个性化广告。"
+          ]
+        ],
+        [
+          "政策变更",
+          [
+            "如本政策有变，新版本将以新的日期发布在本页。"
+          ]
+        ]
+      ],
+      "faq_intro": "关于问天的常见问题。",
+      "faq": [
+        [
+          "星图和天空对不上。",
+          "iPhone 的指南针容易受金属、磁铁和手机壳干扰。请远离这些物品，并将手机在空中画几次“8”字。另请在设置中确认位置（或所选城市）和时间是否正确。"
+        ],
+        [
+          "没有网络能用吗？",
+          "可以。恒星、星座、行星和黄历都内置在应用中，只有广告横幅需要联网。"
+        ],
+        [
+          "为什么某个星座（如白羊座）不在同名的星座里？",
+          "黄道十二星座是太阳周年视路径上自春分点起算、每段 30° 的固定区段。春分点相对恒星缓慢西移（约 2000 年移动一个星座），所以如今每个星座大多落在同名星座以西的那个星座中。应用两者都显示：黄道上紫色的是十二星座，带连线的是天上的星座。"
+        ],
+        [
+          "黄历是什么？",
+          "中国传统历法中每一天的信息：农历日期、干支、二十四节气、值日星宿与建除，以及传统上认为宜做或忌做的事情。这些内容仅作为文化信息展示，并非建议。"
+        ],
+        [
+          "数据来自哪里？",
+          "恒星：XHIP（Anderson & Francis 2012），经 Olaf Frohn 的 d3-celestial（BSD 许可）。中国星官：Stellarium 中国星空文化，经 d3-celestial。行星：美国喷气推进实验室（JPL）。系外行星：NASA 系外行星档案馆。农历：6tail 的 lunar-javascript（MIT 许可）。应用中使用的中国星官数据按与来源相同的 <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> 许可在此提供：<a href=\"data/chinese-asterisms.json\">chinese-asterisms.json</a>。"
+        ],
+        [
+          "为什么有广告？",
+          "广告让问天保持免费。星空画面底部只有一条小横幅，而且不是个性化广告。"
+        ]
+      ]
+    },
+    "zh-Hant": {
+      "lang_name": "繁體中文",
+      "tagline": "問天：舉起 iPhone，即可看到那個方向的恆星、行星、星座、中國星官與黃道十二星座，並附黃曆。",
+      "privacy_title": "隱私政策",
+      "support_title": "支援",
+      "updated_label": "最後更新",
+      "contact_heading": "聯絡我們",
+      "contact_text": "有問題或建議？請發郵件至 {email}。",
+      "privacy": [
+        [
+          "概要",
+          [
+            "問天沒有帳戶，您的設定只儲存在您的 iPhone 上。我們（開發者）不會從應用獲得任何個人資訊。應用會顯示 Google AdMob 提供的廣告。這些廣告不是個人化廣告：應用不會請求追蹤您，也不會使用裝置的廣告識別碼。"
+          ]
+        ],
+        [
+          "您的位置",
+          [
+            "為了顯示您頭頂的星空，應用會在您使用期間請求位置許可權。位置只在您的 iPhone 上用於計算星星和行星的位置，絕不會傳送給我們或任何人。您也可以改為從列表中選擇城市。"
+          ]
+        ],
+        [
+          "運動感測器",
+          [
+            "應用讀取 iPhone 的指南針和運動感測器，以跟隨您手機指向的方向。這些資料只在您的 iPhone 上使用，不會被儲存或傳送。"
+          ]
+        ],
+        [
+          "廣告",
+          [
+            "Google AdMob 在星空畫面底部顯示一條橫幅廣告。為了投放和統計廣告並防止欺詐，Google 的軟體會收到一些資訊，例如您的 IP 地址（可能反映大致位置）、裝置型號和 iOS 版本，以及您與廣告的互動。這些廣告不是個人化廣告，相關資訊不會用於跨其他公司的應用和網站追蹤您。Google 隱私政策：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>；Google 如何使用來自應用的資訊：<a href=\"https://policies.google.com/technologies/partner-sites\">policies.google.com/technologies/partner-sites</a>。"
+          ]
+        ],
+        [
+          "我們儲存什麼",
+          [
+            "什麼也不儲存。應用中沒有帳戶、沒有分析工具，也沒有崩潰報告。如果您在 iOS 設定中同意與應用開發者共享分析資料，Apple 可能會向我們傳送匿名的崩潰報告。"
+          ]
+        ],
+        [
+          "兒童",
+          [
+            "問天是面向所有人的應用。我們不會有意收集兒童的個人資訊，廣告也不是個人化廣告。"
+          ]
+        ],
+        [
+          "政策變更",
+          [
+            "如本政策有變，新版本將以新的日期釋出在本頁。"
+          ]
+        ]
+      ],
+      "faq_intro": "關於問天的常見問題。",
+      "faq": [
+        [
+          "星圖和天空對不上。",
+          "iPhone 的指南針容易受金屬、磁鐵和手機殼干擾。請遠離這些物品，並將手機在空中畫幾次“8”字。另請在設定中確認位置（或所選城市）和時間是否正確。"
+        ],
+        [
+          "沒有網路能用嗎？",
+          "可以。恆星、星座、行星和黃曆都內建在應用中，只有廣告橫幅需要聯網。"
+        ],
+        [
+          "為什麼某個星座（如白羊座）不在同名的星座裡？",
+          "黃道十二星座是太陽週年視路徑上自春分點起算、每段 30° 的固定區段。春分點相對恆星緩慢西移（約 2000 年移動一個星座），所以如今每個星座大多落在同名星座以西的那個星座中。應用兩者都顯示：黃道上紫色的是十二星座，帶連線的是天上的星座。"
+        ],
+        [
+          "黃曆是什麼？",
+          "中國傳統曆法中每一天的資訊：農曆日期、干支、二十四節氣、值日星宿與建除，以及傳統上認為宜做或忌做的事情。這些內容僅作為文化資訊展示，並非建議。"
+        ],
+        [
+          "資料來自哪裡？",
+          "恆星：XHIP（Anderson & Francis 2012），經 Olaf Frohn 的 d3-celestial（BSD 許可）。中國星官：Stellarium 中國星空文化，經 d3-celestial。行星：美國噴氣推進實驗室（JPL）。系外行星：NASA 系外行星檔案館。農曆：6tail 的 lunar-javascript（MIT 許可）。應用中使用的中國星官資料按與來源相同的 <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> 許可在此提供：<a href=\"data/chinese-asterisms.json\">chinese-asterisms.json</a>。"
+        ],
+        [
+          "為什麼有廣告？",
+          "廣告讓問天保持免費。星空畫面底部只有一條小橫幅，而且不是個人化廣告。"
+        ]
       ]
     }
   }
