@@ -1,6 +1,6 @@
 {
   "_comment": "Text of the web pages. Edit, then: python make_pages.py. The first language gets privacy.html / support.html; others privacy-<lang>.html. Put the app icon here as logo.png (180x180, rounded or not). zh-Hant is converted from zh-Hans (OpenCC s2twp) and then checked by eye.",
-  "site": "问天 Wentian",
+  "site": "问天星图 - Wentian Sky Map",
   "contact": "support@dailynumbergames.com",
   "updated": "2026-12-23",
   "languages": {
